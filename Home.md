@@ -78,18 +78,18 @@ These roles focus heavily on day-to-day operations, maintenance, and foundationa
 
 ### Technical Skills (The Foundation)
 
-	* Core Networking Fundamentals: Strong knowledge of Routing and Switching concepts (VLANs, STP, Layer 2/3), TCP/IP model, and basic protocols like DNS, DHCP, and NAT are mandatory.
-	• Hardware and Configuration: Hands-on experience configuring and managing core network devices, including Cisco routers and switches (various models), Cisco Meraki, and Aruba Switches/Access Points.
-	• Security Basics: Familiarity with firewalls, VPN solutions (IPsec/SSL), and network security concepts (ACLs, IDS/IPS).
-	• Monitoring and Support: Ability to use monitoring tools (e.g., SolarWinds, PRTG, Nagios) and apply corrective actions. They handle Tier 1/L1 support and operational maintenance.
-	• Operating Systems: Basic working knowledge of Linux/Unix and Windows systems.
+	* **Core Networking Fundamentals:** Strong knowledge of Routing and Switching concepts (VLANs, STP, Layer 2/3), TCP/IP model, and basic protocols like DNS, DHCP, and NAT are mandatory.
+	• **Hardware and Configuration:** Hands-on experience configuring and managing core network devices, including Cisco routers and switches (various models), Cisco Meraki, and Aruba Switches/Access Points.
+	• **Security Basics:** Familiarity with firewalls, VPN solutions (IPsec/SSL), and network security concepts (ACLs, IDS/IPS).
+	• **Monitoring and Support:** Ability to use monitoring tools (e.g., SolarWinds, PRTG, Nagios) and apply corrective actions. They handle Tier 1/L1 support and operational maintenance.
+	• **Operating Systems:** Basic working knowledge of Linux/Unix and Windows systems.
 
 ### Non-Technical Skills (Operational Effectiveness)
 
-	• Problem-Solving: Ability to identify and resolve network issues using logical troubleshooting methodologies.
-	• Communication: Excellent verbal and written communication skills are essential for interacting with customers, vendors, and cross-functional teams.
-	• Documentation: Ability to maintain accurate documentation of network problems and resolutions.
-	• Attitude: Must be a self-starter, possess a customer-focused attitude, be eager to learn, and display a "can do" attitude.
+	• **Problem-Solving:** Ability to identify and resolve network issues using logical troubleshooting methodologies.
+	• **Communication:** Excellent verbal and written communication skills are essential for interacting with customers, vendors, and cross-functional teams.
+	• **Documentation:** Ability to maintain accurate documentation of network problems and resolutions.
+	• **Attitude:** Must be a self-starter, possess a customer-focused attitude, be eager to learn, and display a "can do" attitude.
 
 ##  II. Mid-Level/General Engineering Roles (e.g., Network Engineer, Network Operations Engineer, Specialist - Network Engineer)
 --------------------------------------------------------------------------------------------------------------------------
