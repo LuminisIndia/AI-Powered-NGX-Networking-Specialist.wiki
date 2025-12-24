@@ -38,8 +38,8 @@ The roles identified fall into several tiers
 
 # III. General Engineering and Specialist Roles
 -------------------------------------------------------------
-	25. Network Engineer (Amdocs, Tata Electronics, BEUMER Group, Capgemini, TRX, Milliman, GLG, Quadeye, 
-Aditi India, LTIMindtree, Coherent Corp., Recro, Lexmark, Hays, AAA Global)
+
+	25. Network Engineer (Amdocs, Tata Electronics, BEUMER Group, Capgemini, TRX, Milliman, GLG, Quadeye, Aditi India, LTIMindtree, Coherent Corp., Recro, Lexmark, Hays, AAA Global)
 	26. Network Operations Engineer (NVIDIA, TaskUs)
 	27. Network Engineer (L2/L3) (Integrated Wireless Solutions)
 	28. Network Engineer 1 (Remote) (Lensa, M.C. Dean, Inc.)
