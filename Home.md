@@ -78,7 +78,7 @@ These roles focus heavily on day-to-day operations, maintenance, and foundationa
 
 ### Technical Skills (The Foundation)
 
-	* **Core Networking Fundamentals:** Strong knowledge of Routing and Switching concepts (VLANs, STP, Layer 2/3), TCP/IP model, and basic protocols like DNS, DHCP, and NAT are mandatory.
+	** •Core Networking Fundamentals:** Strong knowledge of Routing and Switching concepts (VLANs, STP, Layer 2/3), TCP/IP model, and basic protocols like DNS, DHCP, and NAT are mandatory.
 	• **Hardware and Configuration:** Hands-on experience configuring and managing core network devices, including Cisco routers and switches (various models), Cisco Meraki, and Aruba Switches/Access Points.
 	• **Security Basics:** Familiarity with firewalls, VPN solutions (IPsec/SSL), and network security concepts (ACLs, IDS/IPS).
 	• **Monitoring and Support:** Ability to use monitoring tools (e.g., SolarWinds, PRTG, Nagios) and apply corrective actions. They handle Tier 1/L1 support and operational maintenance.
