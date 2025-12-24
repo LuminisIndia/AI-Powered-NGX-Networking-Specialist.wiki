@@ -1,4 +1,4 @@
-** Welcome to the AI-Powered-NGX-Networking-Specialist wiki!**
+![alt](url)** Welcome to the AI-Powered-NGX-Networking-Specialist wiki!**
 
 # **38 distinct job titles**
 
