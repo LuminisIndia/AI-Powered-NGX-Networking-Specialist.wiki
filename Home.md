@@ -1,6 +1,6 @@
-**> Welcome to the AI-Powered-NGX-Networking-Specialist wiki!**
+** Welcome to the AI-Powered-NGX-Networking-Specialist wiki!**
 
-**#  38 distinct job titles**
+# **38 distinct job titles**
 
 Based on the job advertisements and role descriptions provided in the sources, there are 38 distinct job titles related to network engineering and infrastructure across various companies and specialties.
 
