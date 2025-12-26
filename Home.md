@@ -22,56 +22,56 @@ The roles identified fall into several tiers
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/12%20Modern%20Network%20engineer.jpg)
 
 # II. Lead and Senior Engineer Roles
-	7. Lead Network Engineer (CareCentrix, Swire Coca-Cola, USA)
-	8. Senior Network Engineer (AHEAD, Cubic Transportation Systems, NMI, FiberLight, CDW)
-	9. Senior Network Architect/Engineer (Secure SD-WAN & IP/MPLS) (Tata Communications Transformation Services)
-	10. Senior Network Engineer for Deployments (NVIDIA)
-	11. Senior Network Engineer - Network Operations (Fastly)
-	12. Senior Network Operations Engineer - DGX Cloud (NVIDIA)
-	13. Senior Cloud Network Engineer (NiCE)
-	14. Senior Datacenter Network Engineer (The AES Group, h3 Technologies, LLC)
-	15. Sr. Network Engineer (Workday)
-	16. Sr. Staff Cellular Engineer, Network Engineering (Tesla)
-	17. Sr. Network and Systems Engineer (Highspot)
-	18. Sr. Network Engineer - Data Center Network Engineer (AutoZone)
-	19. Network Design & Implementation Lead (Wipro)
-	20. Network Engineer (Team Lead) (ITC Federal)
-	21. L3 Network Operation Engineer (Director) (Morgan Stanley)
-	22. Network Architect (Rockwell Automation, Tata Consultancy Services)
-	23. Network Infrastructure Engineer (UST, NVIDIA)
-	24. Senior Systems Engineer- Network Engineer (FactSet)
+7. Lead Network Engineer (CareCentrix, Swire Coca-Cola, USA)
+8. Senior Network Engineer (AHEAD, Cubic Transportation Systems, NMI, FiberLight, CDW)
+9. Senior Network Architect/Engineer (Secure SD-WAN & IP/MPLS) (Tata Communications Transformation Services)
+10. Senior Network Engineer for Deployments (NVIDIA)
+11. Senior Network Engineer - Network Operations (Fastly)
+12. Senior Network Operations Engineer - DGX Cloud (NVIDIA)
+13. Senior Cloud Network Engineer (NiCE)
+14. Senior Datacenter Network Engineer (The AES Group, h3 Technologies, LLC)
+15. Sr. Network Engineer (Workday)
+16. Sr. Staff Cellular Engineer, Network Engineering (Tesla)
+17. Sr. Network and Systems Engineer (Highspot)
+18. Sr. Network Engineer - Data Center Network Engineer (AutoZone)
+19. Network Design & Implementation Lead (Wipro)
+20. Network Engineer (Team Lead) (ITC Federal)
+21. L3 Network Operation Engineer (Director) (Morgan Stanley)
+22. Network Architect (Rockwell Automation, Tata Consultancy Services)
+23. Network Infrastructure Engineer (UST, NVIDIA)
+24. Senior Systems Engineer- Network Engineer (FactSet)
 
 # III. General Engineering and Specialist Roles
 -------------------------------------------------------------
 
-	25. Network Engineer (Amdocs, Tata Electronics, BEUMER Group, Capgemini, TRX, Milliman, GLG, Quadeye, Aditi India, LTIMindtree, Coherent Corp., Recro, Lexmark, Hays, AAA Global)
-	26. Network Operations Engineer (NVIDIA, TaskUs)
-	27. Network Engineer (L2/L3) (Integrated Wireless Solutions)
-	28. Network Engineer 1 (Remote) (Lensa, M.C. Dean, Inc.)
-	29. Network Engineer - NOC Operations Specialist (Zensar Technologies)
-	30. Network Engineer - Firewall (Aptino, Inc.)
-	31. Network Engineer - Cisco SDWAN Migration Specialist (Ingrain Systems Inc)
-	32. Specialist - Network Engineer (Ericsson)
-	33. Engineer - Global Network Operations (Tata Communications)
-	34. Network Specialist (Kyndryl)
-	35. Network Support Specialist (Kyndryl)
-	36. Network Engineering Specialist Advisor (NTT DATA)
-	37. IT Infrastructure & Network Engineer (Larsen & Toubro)
+25. Network Engineer (Amdocs, Tata Electronics, BEUMER Group, Capgemini, TRX, Milliman, GLG, Quadeye, Aditi India, LTIMindtree, Coherent Corp., Recro, Lexmark, Hays, AAA Global)
+26. Network Operations Engineer (NVIDIA, TaskUs)
+27. Network Engineer (L2/L3) (Integrated Wireless Solutions)
+28. Network Engineer 1 (Remote) (Lensa, M.C. Dean, Inc.)
+29. Network Engineer - NOC Operations Specialist (Zensar Technologies)
+30. Network Engineer - Firewall (Aptino, Inc.)
+31. Network Engineer - Cisco SDWAN Migration Specialist (Ingrain Systems Inc)
+32. Specialist - Network Engineer (Ericsson)
+33. Engineer - Global Network Operations (Tata Communications)
+34. Network Specialist (Kyndryl)
+35. Network Support Specialist (Kyndryl)
+36. Network Engineering Specialist Advisor (NTT DATA)
+37. IT Infrastructure & Network Engineer (Larsen & Toubro)
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/14%20Hybrid%20software%20and%20network%20engineer.jpg)
 
 # IV. Specialized Technical/Development Roles
 
 -------------------------------------------------------------
-	38. Engineer - Network Stack Development (Qualcomm)
-	39. Network Protocol Test Engineer (Tarana Wireless)
-	40. Network Platform Development Engineer (Marvell Technology)
-	41. Network Observability Engineer (Macquarie Group)
-	42. Edge Network Engineer (Speedcast)
-	43. Cisco ISE Network Engineer (MatchPoint)
-	44. Network Architect (Tata Consultancy Services, Rockwell Automation)
-	45. Infra Engineer - Network Operation (GMI Cloud)
-	46. Infrastructure Specialist (Kyndryl)
+38. Engineer - Network Stack Development (Qualcomm)
+39. Network Protocol Test Engineer (Tarana Wireless)
+40. Network Platform Development Engineer (Marvell Technology)
+41. Network Observability Engineer (Macquarie Group)
+42. Edge Network Engineer (Speedcast)
+43. Cisco ISE Network Engineer (MatchPoint)
+44. Network Architect (Tata Consultancy Services, Rockwell Automation)
+45. Infra Engineer - Network Operation (GMI Cloud)
+46. Infrastructure Specialist (Kyndryl)
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/2%20The%20networ%20is%20the%20unseen%20engine%20of%20progress.jpg)
 
@@ -97,23 +97,23 @@ These roles focus heavily on day-to-day operations, maintenance, and foundationa
 
 • **Hardware and Configuration:** Hands-on experience configuring and managing core network devices, including Cisco routers and switches (various models), Cisco Meraki, and Aruba Switches/Access Points.
 
-	• **Security Basics:** Familiarity with firewalls, VPN solutions (IPsec/SSL), and network security concepts (ACLs, IDS/IPS).
+• **Security Basics:** Familiarity with firewalls, VPN solutions (IPsec/SSL), and network security concepts (ACLs, IDS/IPS).
 
-	• **Monitoring and Support:** Ability to use monitoring tools (e.g., SolarWinds, PRTG, Nagios) and apply corrective actions. They handle Tier 1/L1 support and operational maintenance.
+• **Monitoring and Support:** Ability to use monitoring tools (e.g., SolarWinds, PRTG, Nagios) and apply corrective actions. They handle Tier 1/L1 support and operational maintenance.
 
-	• **Operating Systems:** Basic working knowledge of Linux/Unix and Windows systems.
+• **Operating Systems:** Basic working knowledge of Linux/Unix and Windows systems.
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/5%20Three%20pillars%20of%20transformation.jpg)
 
 ### Non-Technical Skills (Operational Effectiveness)
 
-	• **Problem-Solving:** Ability to identify and resolve network issues using logical troubleshooting methodologies.
+• **Problem-Solving:** Ability to identify and resolve network issues using logical troubleshooting methodologies.
 
-	• **Communication:** Excellent verbal and written communication skills are essential for interacting with customers, vendors, and cross-functional teams.
+• **Communication:** Excellent verbal and written communication skills are essential for interacting with customers, vendors, and cross-functional teams.
 
-	• **Documentation:** Ability to maintain accurate documentation of network problems and resolutions.
+• **Documentation:** Ability to maintain accurate documentation of network problems and resolutions.
 
-	• **Attitude:** Must be a self-starter, possess a customer-focused attitude, be eager to learn, and display a "can do" attitude.
+• **Attitude:** Must be a self-starter, possess a customer-focused attitude, be eager to learn, and display a "can do" attitude.
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/6%20The%20cloud-native%20network.jpg)
 
@@ -126,15 +126,15 @@ These roles involve supporting complex, production-impacting infrastructures, de
 ### Technical Skills (Deep Infrastructure & Operations)
 -------------------------------------------------------------
 
-	• Advanced Routing & Switching: Deep knowledge of BGP, OSPF, and EIGRP is required. They must understand L2 technologies like VLANs, STP, HSRP/VRRP, and advanced switching concepts like VPC/MLAG.
+• **Advanced Routing & Switching:** Deep knowledge of BGP, OSPF, and EIGRP is required. They must understand L2 technologies like VLANs, STP, HSRP/VRRP, and advanced switching concepts like VPC/MLAG.
 
-	• Operational Security: Hands-on experience managing next-generation firewalls (NGFWs) such as Palo Alto (PAN-OS) and Cisco ASA/FTD. This includes configuring VPNs (IPsec, SSL) and administering access control policies.
+• **Operational Security:** Hands-on experience managing next-generation firewalls (NGFWs) such as Palo Alto (PAN-OS) and Cisco ASA/FTD. This includes configuring VPNs (IPsec, SSL) and administering access control policies.
 
-	• Monitoring and Incident Response: Strong track record in incident management and alert response within defined SLAs. Proficiency in monitoring tools like SolarWinds, NetFlow, and utilizing packet capture software (Wireshark) for advanced problem determination.
+• **Monitoring and Incident Response:** Strong track record in incident management and alert response within defined SLAs. Proficiency in monitoring tools like SolarWinds, NetFlow, and utilizing packet capture software (Wireshark) for advanced problem determination.
 
-	• Cloud Awareness: Familiarity with public cloud networking concepts (AWS, Azure, GCP).
+• **Cloud Awareness:** Familiarity with public cloud networking concepts (AWS, Azure, GCP).
 
-	• Emerging Technologies (Optional/Preferred): Basic knowledge or familiarity with SDN (Cisco ACI/NSX), SD-WAN (Versa, Fortinet), and scripting for basic automation.
+• **Emerging Technologies (Optional/Preferred):** Basic knowledge or familiarity with SDN (Cisco ACI/NSX), SD-WAN (Versa, Fortinet), and scripting for basic automation.
 
 
 ### Non-Technical Skills (Execution and Reliability)
