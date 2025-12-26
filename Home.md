@@ -91,7 +91,7 @@ These roles focus heavily on day-to-day operations, maintenance, and foundationa
 
 ### Technical Skills (The Foundation)
 
-**Core Networking Fundamentals:** Strong knowledge of Routing and Switching concepts (VLANs, STP, Layer 2/3), TCP/IP model, and basic protocols like DNS, DHCP, and NAT are mandatory.
+• **Core Networking Fundamentals:** Strong knowledge of Routing and Switching concepts (VLANs, STP, Layer 2/3), TCP/IP model, and basic protocols like DNS, DHCP, and NAT are mandatory.
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/4%20foundation%20of%20routing%20and%20switching.jpg)
 
@@ -141,13 +141,13 @@ These roles involve supporting complex, production-impacting infrastructures, de
 
 -------------------------------------------------------------
 
-	• Troubleshooting Expertise: Advanced problem-solving and analytical skills, particularly the ability to troubleshoot all layers of the OSI model.
+• **Troubleshooting Expertise:** Advanced problem-solving and analytical skills, particularly the ability to troubleshoot all layers of the OSI model.
 
-	• Operational Discipline: Strong ownership in continuous improvement, adhering to change management procedures, and maintaining/creating procedural and operational documentation (SOPs).
+• **Operational Discipline:** Strong ownership in continuous improvement, adhering to change management procedures, and maintaining/creating procedural and operational documentation (SOPs).
 
-	• Multi-Team Collaboration: Ability to collaborate effectively with cross-functional teams (e.g., security, development, vendors).
+• **Multi-Team Collaboration:** Ability to collaborate effectively with cross-functional teams (e.g., security, development, vendors).
 
-	• Independence: Able to work on assigned tasks with minimal supervision and prioritize multiple projects efficiently.
+• **Independence:** Able to work on assigned tasks with minimal supervision and prioritize multiple projects efficiently.
 
 
 ## III. Lead and Senior Engineer Roles (e.g., Senior Network Engineer, Lead Network Engineer, Datacenter Network Engineer)
@@ -163,15 +163,15 @@ These roles typically require 8-15 years of experience and are responsible for o
 
 -------------------------------------------------------------
 
-	• Expert Core Networking: Expertise in large-scale BGP, OSPF/ISIS, and MPLS networks. Advanced understanding of features like VXLAN, EVPN (Data Center Fabrics), and multicarrier networking.
+• **Expert Core Networking:** Expertise in large-scale BGP, OSPF/ISIS, and MPLS networks. Advanced understanding of features like VXLAN, EVPN (Data Center Fabrics), and multicarrier networking.
 
-	• Cloud Architecture: Strong experience designing, deploying, and securing virtual networks in multiple cloud environments (AWS, Azure, GCP). This includes specific components like AWS Transit Gateway or ExpressRoute connectivity.
+• **Cloud Architecture:** Strong experience designing, deploying, and securing virtual networks in multiple cloud environments (AWS, Azure, GCP). This includes specific components like AWS Transit Gateway or ExpressRoute connectivity.
 
-	• SDN and SASE Mastery: Mandatory hands-on experience with modern solutions like SD-WAN (Cisco Viptela, Fortinet, Versa) and Secure Access Service Edge (SASE), including Zscaler ZIA/ZPA.
+• **SDN and SASE Mastery:** Mandatory hands-on experience with modern solutions like SD-WAN (Cisco Viptela, Fortinet, Versa) and Secure Access Service Edge (SASE), including Zscaler ZIA/ZPA.
 
-	• Automation and Scripting: Proficiency in Python and Ansible is highly desirable (often required) for automation, deployment, configuration management, and scripting against vendor APIs. Experience with Terraform for Infrastructure as Code (IaC) is critical for cloud-focused roles.
+• **Automation and Scripting:** Proficiency in Python and Ansible is highly desirable (often required) for automation, deployment, configuration management, and scripting against vendor APIs. Experience with Terraform for Infrastructure as Code (IaC) is critical for cloud-focused roles.
 
-	• Security Deep Dive: Deep experience managing firewall security, often including high-end platforms like Palo Alto and F5 Load Balancers/WAFs for traffic distribution and security.
+• **Security Deep Dive:** Deep experience managing firewall security, often including high-end platforms like Palo Alto and F5 Load Balancers/WAFs for traffic distribution and security.
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/8%20Integrated%20security%20fabric.jpg)
 
@@ -179,13 +179,13 @@ These roles typically require 8-15 years of experience and are responsible for o
 
 -------------------------------------------------------------
 
-	• Technical Leadership/Mentorship: Demonstrated ability to mentor junior engineers, coach team members, and provide technical guidance/direction.
+• **Technical Leadership/Mentorship:** Demonstrated ability to mentor junior engineers, coach team members, and provide technical guidance/direction.
 
-	• Project Management: Proven ability to lead network infrastructure projects from conception to completion, manage multiple priorities, and ensure deadlines are met.
+• **Project Management:** Proven ability to lead network infrastructure projects from conception to completion, manage multiple priorities, and ensure deadlines are met.
 
-	• Architectural Documentation: Ability to develop and maintain comprehensive, high-quality documentation (HLD, LLD, diagrams, SOPs).
+• **Architectural Documentation:** Ability to develop and maintain comprehensive, high-quality documentation (HLD, LLD, diagrams, SOPs).
 
-	• Stakeholder Communication: Excellent communication skills necessary to articulate complex technical issues and network strategies to non-technical business stakeholders and management.
+• **Stakeholder Communication:** Excellent communication skills necessary to articulate complex technical issues and network strategies to non-technical business stakeholders and management.
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/9%20New%20frontiers.jpg)
 
@@ -201,33 +201,33 @@ These are strategic roles, typically requiring 10+ years (often 12-15+ years) of
 
 -------------------------------------------------------------
 
-	• Hyperscale Backbone & Data Center Design: Deep experience designing and operating global backbone networks at hyperscale, including multi-terabit scale fabrics. Expert knowledge of CLOS/Spine-Leaf architectures, EVPN/VXLAN, and advanced BGP routing principles (traffic engineering, route policy).
+• **Hyperscale Backbone & Data Center Design:** Deep experience designing and operating global backbone networks at hyperscale, including multi-terabit scale fabrics. Expert knowledge of CLOS/Spine-Leaf architectures, EVPN/VXLAN, and advanced BGP routing principles (traffic engineering, route policy).
 
-	• Advanced Core Protocols: Expert-level mastery of advanced protocols such as MPLS, ISIS, Segment Routing (SR), and large-scale Anycast deployments for global content delivery.
+• **Advanced Core Protocols:** Expert-level mastery of advanced protocols such as MPLS, ISIS, Segment Routing (SR), and large-scale Anycast deployments for global content delivery.
 
-	• AI/HPC Networking: Specific experience in low-latency networks, Infiniband, or RoCEv2 (RDMA) is highly desirable for AI/ML infrastructure companies.
+• **AI/HPC Networking:**Specific experience in low-latency networks, Infiniband, or RoCEv2 (RDMA) is highly desirable for AI/ML infrastructure companies.
 
-	• Strategic Automation & IaC: Expected to define and evolve the automation architecture (e.g., GitOps-driven pipelines, CI/CD, Python, Terraform) for configuration, deployment, and monitoring across the entire infrastructure footprint.
+• **Strategic Automation & IaC:** Expected to define and evolve the automation architecture (e.g., GitOps-driven pipelines, CI/CD, Python, Terraform) for configuration, deployment, and monitoring across the entire infrastructure footprint.
 
-	• Observability Engineering: Architecting and maintaining full observability and telemetry pipelines (Prometheus, Grafana, Splunk, NetFlow/sFlow) to drive operational stability and metrics based on SRE principles.
+• **Observability Engineering:** Architecting and maintaining full observability and telemetry pipelines (Prometheus, Grafana, Splunk, NetFlow/sFlow) to drive operational stability and metrics based on SRE principles.
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/11%20Monitoring.jpg)
 
 ### Non-Technical Skills (Strategy and Vision)
 
-	• Strategic Vision and Architectural Direction: Defining and evolving the long-term network strategy and architecture spanning multiple clouds and regions. This involves strategic planning and risk identification.
+• S**trategic Vision and Architectural Direction:** Defining and evolving the long-term network strategy and architecture spanning multiple clouds and regions. This involves strategic planning and risk identification.
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/13%20Human%20Element.jpg)
 
-	• Organizational Leadership: Providing technical leadership and clear architectural direction across multiple engineering teams. This includes hiring, developing people, managing performance, and setting team strategy.
+• **Organizational Leadership:** Providing technical leadership and clear architectural direction across multiple engineering teams. This includes hiring, developing people, managing performance, and setting team strategy.
 
-	• Autonomy and Ambiguity: Comfortable working independently in fast-moving, ambiguous environments, balancing strategic design with execution realities.
+• **Autonomy and Ambiguity:** Comfortable working independently in fast-moving, ambiguous environments, balancing strategic design with execution realities.
 
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/15%20Architect%20of%20the%20digital%20future.jpg)
 
-	• Compliance and Governance: Driving adherence to stringent compliance standards (e.g., SOC, HIPAA, NIST, regulatory compliance) and reviewing change management processes at a high level.
+• **Compliance and Governance:** Driving adherence to stringent compliance standards (e.g., SOC, HIPAA, NIST, regulatory compliance) and reviewing change management processes at a high level.
 
-	• Business Impact Focus: Designing solutions based on business requirements, ensuring scalability, resiliency, and security requirements are met.
+• **Business Impact Focus:** Designing solutions based on business requirements, ensuring scalability, resiliency, and security requirements are met.
 
 
