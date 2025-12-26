@@ -4,7 +4,7 @@
 
 Based on the job advertisements and role descriptions provided in the sources, 
 there are 38 distinct job titles related to network engineering and infrastructure across various companies and specialties.
-
+![alt](url)https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/1%20Anatomy%20of%20the%20modern%20network%20engineer.jpg
 The roles identified fall into several tiers 
 (Architect/Principal, Lead/Senior Engineer, Engineer/Specialist, and Developer/Consultant):
 
