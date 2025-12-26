@@ -95,7 +95,7 @@ These roles focus heavily on day-to-day operations, maintenance, and foundationa
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/4%20foundation%20of%20routing%20and%20switching.jpg)
 
-	• **Hardware and Configuration:** Hands-on experience configuring and managing core network devices, including Cisco routers and switches (various models), Cisco Meraki, and Aruba Switches/Access Points.
+• **Hardware and Configuration:** Hands-on experience configuring and managing core network devices, including Cisco routers and switches (various models), Cisco Meraki, and Aruba Switches/Access Points.
 
 	• **Security Basics:** Familiarity with firewalls, VPN solutions (IPsec/SSL), and network security concepts (ACLs, IDS/IPS).
 
