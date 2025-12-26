@@ -12,12 +12,12 @@ The roles identified fall into several tiers
 
 # I. Principal/Staff and Architect Roles (Top Tier)
 -------------------------------------------------------------
-	1. Principal Network Architect (OpenAI)
-	2. Principal Network Engineer – Ops and Reliability (Blue Signal Search)
-	3. Principal Engineer - Network (Westinghouse Electric Company)
-	4. Principal Network Development Engineer (Oracle)
-	5. Staff Network Engineer (Lambda)
-	6. Senior Principal Field Service Engineer (Northrop Grumman)
+1. Principal Network Architect (OpenAI)
+2. Principal Network Engineer – Ops and Reliability (Blue Signal Search)
+3. Principal Engineer - Network (Westinghouse Electric Company)
+4. Principal Network Development Engineer (Oracle)
+5. Staff Network Engineer (Lambda)
+6. Senior Principal Field Service Engineer (Northrop Grumman)
 
 ![alt](https://github.com/LuminisIndia/AI-Powered-NGX-Networking-Specialist/blob/main/12%20Modern%20Network%20engineer.jpg)
 
